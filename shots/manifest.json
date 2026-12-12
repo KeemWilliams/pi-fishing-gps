@@ -1,0 +1,79 @@
+{
+  "map-currents-wind": {
+    "file": "map-currents-wind.webp",
+    "file1x": "map-currents-wind-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 146134
+  },
+  "map-overview": {
+    "file": "map-overview.webp",
+    "file1x": "map-overview-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 138994
+  },
+  "map-night": {
+    "file": "map-night.webp",
+    "file1x": "map-night-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 142872
+  },
+  "today-kiosk": {
+    "file": "today-kiosk.webp",
+    "file1x": "today-kiosk-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 150836
+  },
+  "today-wind": {
+    "file": "today-wind.webp",
+    "file1x": "today-wind-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 122064
+  },
+  "today-night": {
+    "file": "today-night.webp",
+    "file1x": "today-night-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 158850
+  },
+  "species-grid": {
+    "file": "species-grid.webp",
+    "file1x": "species-grid-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 95176
+  },
+  "species-detail": {
+    "file": "species-detail.webp",
+    "file1x": "species-detail-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 91154
+  },
+  "ask-answer": {
+    "file": "ask-answer.webp",
+    "file1x": "ask-answer-1x.webp",
+    "width": 2048,
+    "height": 1200,
+    "bytes": 117410
+  },
+  "phone-today": {
+    "file": "phone-today.webp",
+    "file1x": "phone-today-1x.webp",
+    "width": 750,
+    "height": 1624,
+    "bytes": 79558
+  },
+  "phone-map": {
+    "file": "phone-map.webp",
+    "file1x": "phone-map-1x.webp",
+    "width": 750,
+    "height": 1624,
+    "bytes": 99692
+  }
+}
